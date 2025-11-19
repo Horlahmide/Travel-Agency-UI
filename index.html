@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WanderWave Travel — Explore the world</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="WanderWave Home"
+          >Wander<span>Wave</span></a
+        >
+
+        <input id="menu-toggle" type="checkbox" aria-hidden="true" />
+        <label for="menu-toggle" class="menu-toggle" aria-hidden="true"
+          >☰</label
+        >
+
+        <nav class="nav" aria-label="Main Navigation">
+          <ul>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="cta-group">
+          <a class="btn btn-outline" href="#packages">Explore</a>
+          <a class="btn btn-primary" href="#contact">Book Now</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Travel smarter. Travel brighter.</h1>
+            <p>
+              Curated trips, sustainable choices, and unforgettable experiences
+              — handcrafted for you.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#destinations"
+                >Explore Destinations</a
+              >
+              <a class="btn btn-ghost" href="#packages">View Packages</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="feature">
+              <div class="pin">✈️</div>
+              <div>
+                <strong>Handpicked</strong>
+                <div class="muted">Local guides & authentic stays</div>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="pin">🌿</div>
+              <div>
+                <strong>Sustainable</strong>
+                <div class="muted">Carbon-aware itineraries</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <svg
+          class="hero-wave"
+          viewBox="0 0 1200 120"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,0 C300,100 900,0 1200,80 L1200 120 L0 120 Z"
+            fill="var(--surface)"
+          />
+        </svg>
+      </section>
+
+      <section id="destinations" class="destinations container">
+        <h2>Featured Destinations</h2>
+        <p class="lead">
+          Handpicked places with memorable journeys — from hidden gems to
+          classic favorites.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <div
+              class="card-media"
+              style="
+                background-image: linear-gradient(
+                    0deg,
+                    rgba(0, 0, 0, 0.35),
+                    rgba(0, 0, 0, 0.1)
+                  ),
+                  url('img/place-2.jpg');
+              "
+            >
+              <span class="tag">Europe</span>
+            </div>
+            <div class="card-body">
+              <h3>Paris, France</h3>
+              <p class="muted">
+                Romance, art, and cafés — timeless city escapes.
+              </p>
+              <div class="card-actions">
+                <a class="btn btn-outline small" href="#">View</a>
+                <a class="btn btn-primary small" href="#">Book</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div
+              class="card-media"
+              style="
+                background-image: linear-gradient(
+                    0deg,
+                    rgba(0, 0, 0, 0.35),
+                    rgba(0, 0, 0, 0.1)
+                  ),
+                  url('img/place-4.jpg');
+              "
+            >
+              <span class="tag">Asia</span>
+            </div>
+            <div class="card-body">
+              <h3>Bali, Indonesia</h3>
+              <p class="muted">Beaches, temples, and restorative escapes.</p>
+              <div class="card-actions">
+                <a class="btn btn-outline small" href="#">View</a>
+                <a class="btn btn-primary small" href="#">Book</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div
+              class="card-media"
+              style="
+                background-image: linear-gradient(
+                    0deg,
+                    rgba(0, 0, 0, 0.35),
+                    rgba(0, 0, 0, 0.1)
+                  ),
+                  url('img/place-3.jpg');
+              "
+            >
+              <span class="tag">Asia</span>
+            </div>
+            <div class="card-body">
+              <h3>Kyoto, Japan</h3>
+              <p class="muted">Seasons, gardens, and culture-rich journeys.</p>
+              <div class="card-actions">
+                <a class="btn btn-outline small" href="#">View</a>
+                <a class="btn btn-primary small" href="#">Book</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div
+              class="card-media"
+              style="
+                background-image: linear-gradient(
+                    0deg,
+                    rgba(0, 0, 0, 0.35),
+                    rgba(0, 0, 0, 0.1)
+                  ),
+                  url('img/mountain.jpg');
+              "
+            >
+              <span class="tag">Nature</span>
+            </div>
+            <div class="card-body">
+              <h3>Iceland</h3>
+              <p class="muted">
+                Northern lights, glaciers, and wild landscapes.
+              </p>
+              <div class="card-actions">
+                <a class="btn btn-outline small" href="#">View</a>
+                <a class="btn btn-primary small" href="#">Book</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="testimonials" class="testimonials">
+        <div class="container">
+          <h2>Traveler Stories</h2>
+          <div class="testimonial-list">
+            <blockquote class="testimonial">
+              “Our Bali trip was seamless — the local guide made everything
+              magical.”<cite>— Priya R.</cite>
+            </blockquote>
+            <blockquote class="testimonial">
+              “WanderWave's Iceland itinerary was balanced and
+              adventurous.”<cite>— Mark L.</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact container">
+        <div class="contact-grid">
+          <div>
+            <h2>Ready to go?</h2>
+            <p>
+              Tell us where you'd like to go and we'll create a tailor-made
+              itinerary.
+            </p>
+            <a class="btn btn-primary" href="#">Start Planning</a>
+          </div>
+          <form class="contact-form" aria-label="Contact form">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input
+                type="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+            </label>
+            <label>
+              Destination
+              <input type="text" name="destination" placeholder="e.g. Bali" />
+            </label>
+            <button class="btn btn-primary" type="submit">Send</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          © <span id="year">2025</span> WanderWave Travel — Crafted Journeys
+        </p>
+        <nav aria-label="Footer Navigation">
+          <a href="#privacy">Privacy</a>
+          <a href="#terms">Terms</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
